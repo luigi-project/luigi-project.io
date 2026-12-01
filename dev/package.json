@@ -45,6 +45,6 @@
     "gray-matter": {
       "js-yaml": "^4.2.0"
     },
-    "@11ty/recursive-copy": "^5.0.2"
+    "@11ty/recursive-copy": "^5.2.0"
   }
 }

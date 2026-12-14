@@ -189,6 +189,18 @@
       max-width: calc(1290px - 50px);
     }
   }
+
+  
+  .powered-by {
+    border-top: 1px solid #b6bac1;
+    padding: 10px;
+    font-size: small;
+    text-align: right;
+  }
+
+  .netlify-logo {
+    height: 28px;
+  }
 }
 
 .neonephos-logo.dark-bg {
@@ -206,3 +218,4 @@
     display: none;
   }
 }
+

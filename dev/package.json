@@ -24,7 +24,7 @@
     "test:all": "node --test --test-timeout=120000 \"test/*.test.js\""
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.6",
+    "@11ty/eleventy": "3.2.0",
     "@11ty/eleventy-plugin-handlebars": "1.0.0",
     "autoprefixer": "10.4.20",
     "concurrently": "10.0.6",
